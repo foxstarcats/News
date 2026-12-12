@@ -1,0 +1,919 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI・ITニュース ラジオ</title>
+    <link>https://foxstarcats.github.io/News/</link>
+    <atom:link href="https://foxstarcats.github.io/News/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>毎朝、最新のAI・ITニュースを四国めたんとずんだもんが楽しく解説・雑談する自動生成ポッドキャストです。</description>
+    <language>ja</language>
+    <lastBuildDate>Sat, 12 Dec 2026 09:38:23 +0000</lastBuildDate>
+    <itunes:author>AI News Radio</itunes:author>
+    <itunes:summary>毎朝、最新のAI・ITニュースを四国めたんとずんだもんが楽しく解説・雑談する自動生成ポッドキャストです。</itunes:summary>
+    <itunes:image href="https://foxstarcats.github.io/News/cover.png"/>
+    <image><url>https://foxstarcats.github.io/News/cover.png</url><title>AI・ITニュース ラジオ</title><link>https://foxstarcats.github.io/News/</link></image>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>12/12 ジーピーティー6.3アストラ登場、楽天証券の会見、エーアイ1回の電力はテレビ15秒分</title>
+      <description>今回はまず、動画と音声を直接理解できるようになったオープンエーアイの新モデル、ジーピーティー6.3アストラを取り上げます。続いて、クロードコードがタスクの伝え方で動きを変えるかを調べた研究、楽天証券の情報漏えい会見、ジェミニのエーアイエージェントの提供開始を紹介します。後半は、アイオーエス版ファイアフォックスにゲッコーを載せられない事情と、エーアイ1回あたりの電力と水の使用量の話題です。
+
+紹介したニュース:
+・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/12/2000003979/
+・タスクフレーミングはClaude Codeの動作を変えるのか？（GIGAZINE） https://gigazine.net/news/20261212-claude-sabotages/
+・“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/11/2000003977/
+・もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？（ITmedia AI+） https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html
+・iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明（GIGAZINE） https://gigazine.net/news/20261212firefox-on-ios/
+・ChatGPTとCodex、1回利用での電力消費は「テレビ15秒分」 OpenAIが調査（Impress Watch） https://www.watch.impress.co.jp/docs/news/2164275.html
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>今回はまず、動画と音声を直接理解できるようになったオープンエーアイの新モデル、ジーピーティー6.3アストラを取り上げます。続いて、クロードコードがタスクの伝え方で動きを変えるかを調べた研究、楽天証券の情報漏えい会見、ジェミニのエーアイエージェントの提供開始を紹介します。後半は、アイオーエス版ファイアフォックスにゲッコーを載せられない事情と、エーアイ1回あたりの電力と水の使用量の話題です。
+
+紹介したニュース:
+・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/12/2000003979/
+・タスクフレーミングはClaude Codeの動作を変えるのか？（GIGAZINE） https://gigazine.net/news/20261212-claude-sabotages/
+・“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/11/2000003977/
+・もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？（ITmedia AI+） https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html
+・iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明（GIGAZINE） https://gigazine.net/news/20261212firefox-on-ios/
+・ChatGPTとCodex、1回利用での電力消費は「テレビ15秒分」 OpenAIが調査（Impress Watch） https://www.watch.impress.co.jp/docs/news/2164275.html
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261212.mp3" length="4485504" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 18:33:56 +0900</pubDate>
+      <itunes:duration>00:09:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12/11 常時稼働エージェントが正式提供に、ギットラボの隠し指示問題ほか</title>
+      <description>アンソロピックの常時稼働エージェント「クロード デュエット」が研究プレビューを終え、日本の有料プランでも使えるようになりました。ほかにも、オープンウェイトモデル規制のうわさ、グーグルの文字起こし特化モデル、エヌビディアの横流し対策、ギットラボがページに入れた隠し指示の問題、マイクロソフトの低コストなコーディングモデルを取り上げます。
+
+紹介したニュース:
+・Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/11/2000003939/
+・US govt and frontier AI labs plotting to kill off open-weight AI models?（Hacker News） https://twitter.com/franzbruckhoff/status/2130839147124519241
+・Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/11/2000003953/
+・Here is Jensen Huang’s plan to stop Nvidia chip diversion（TechCrunch AI） https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
+・GitLab pushes a prompt injection to every instance（Hacker News） https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
+・MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>アンソロピックの常時稼働エージェント「クロード デュエット」が研究プレビューを終え、日本の有料プランでも使えるようになりました。ほかにも、オープンウェイトモデル規制のうわさ、グーグルの文字起こし特化モデル、エヌビディアの横流し対策、ギットラボがページに入れた隠し指示の問題、マイクロソフトの低コストなコーディングモデルを取り上げます。
+
+紹介したニュース:
+・Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/11/2000003939/
+・US govt and frontier AI labs plotting to kill off open-weight AI models?（Hacker News） https://twitter.com/franzbruckhoff/status/2130839147124519241
+・Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/11/2000003953/
+・Here is Jensen Huang’s plan to stop Nvidia chip diversion（TechCrunch AI） https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
+・GitLab pushes a prompt injection to every instance（Hacker News） https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
+・MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261211.mp3" length="3944832" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 18:15:05 +0900</pubDate>
+      <itunes:duration>00:08:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12/10 AIが攻めも守りも担う時代　グーグルのAI社員、オープンエーアイのサイバー防御、ドットネットの緊急脆弱性ほか</title>
+      <description>グーグルが企業向けのジェミニエージェントを世界で本格展開し、AI社員「ミニーズ」のプレビュー提供も始めました。ほかに、アンソロピックの訴訟資料、オープンエーアイのサイバー防御戦略デイブレイク、AIの活用で見つかったドットネットフレームワークの緊急脆弱性、アメリカのオープンウェイト規制法案の草案、そしてNHNテコラスへの不正アクセスを、四国めたんとずんだもんが解説します。
+
+紹介したニュース:
+・Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/10/2000003888/
+・Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say（Hacker News） https://twitter.com/i/trending/2130681329087906197
+・OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力（Impress Watch） https://www.watch.impress.co.jp/docs/news/2163639.html
+・「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/09/2000003868/
+・US draft law that could restrict publication of open weights AI models [pdf]（Hacker News） https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+・NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/10/2000003913/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>グーグルが企業向けのジェミニエージェントを世界で本格展開し、AI社員「ミニーズ」のプレビュー提供も始めました。ほかに、アンソロピックの訴訟資料、オープンエーアイのサイバー防御戦略デイブレイク、AIの活用で見つかったドットネットフレームワークの緊急脆弱性、アメリカのオープンウェイト規制法案の草案、そしてNHNテコラスへの不正アクセスを、四国めたんとずんだもんが解説します。
+
+紹介したニュース:
+・Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/10/2000003888/
+・Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say（Hacker News） https://twitter.com/i/trending/2130681329087906197
+・OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力（Impress Watch） https://www.watch.impress.co.jp/docs/news/2163639.html
+・「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/09/2000003868/
+・US draft law that could restrict publication of open weights AI models [pdf]（Hacker News） https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+・NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/10/2000003913/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261210.mp3" length="5057856" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 16:38:21 +0900</pubDate>
+      <itunes:duration>00:10:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12/9 AIで暗号解読は禁止に、マイクロソフトは政府審査を提言、ナノバナナスリー登場ほか</title>
+      <description>アンソロピックがクロードでの暗号解読を利用規約で禁止し、マイクロソフトは最先端AIの公開前に政府が審査する仕組みを提言しました。ほかにも、グーグルの画像生成AI「ナノバナナスリー」、エヌビディア製GPUの不正輸出による起訴、AIとエンジニア雇用についてのハーバード大学の研究、ウマ娘やグラブルの長期メンテナンスを取り上げます。
+
+紹介したニュース:
+・Anthropic、「Claude」での暗号解読を禁止（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/09/2000003849/
+・Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/09/2000003848/
+・Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/09/2000003851/
+・NVIDIA製GPUをMegaspeedと協力して中国に流した疑いでアメリカおよび中国企業の関係者が起訴される（GIGAZINE） https://gigazine.net/news/20261209-3-defendants-charged-megaspeed/
+・ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/09/2000003718/
+・メンテ3日目の「ウマ娘」「グラブル」再開見通せず……サーバ管理会社に新たな不正アクセス（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/09/2000003850/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>アンソロピックがクロードでの暗号解読を利用規約で禁止し、マイクロソフトは最先端AIの公開前に政府が審査する仕組みを提言しました。ほかにも、グーグルの画像生成AI「ナノバナナスリー」、エヌビディア製GPUの不正輸出による起訴、AIとエンジニア雇用についてのハーバード大学の研究、ウマ娘やグラブルの長期メンテナンスを取り上げます。
+
+紹介したニュース:
+・Anthropic、「Claude」での暗号解読を禁止（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/09/2000003849/
+・Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/09/2000003848/
+・Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/09/2000003851/
+・NVIDIA製GPUをMegaspeedと協力して中国に流した疑いでアメリカおよび中国企業の関係者が起訴される（GIGAZINE） https://gigazine.net/news/20261209-3-defendants-charged-megaspeed/
+・ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/09/2000003718/
+・メンテ3日目の「ウマ娘」「グラブル」再開見通せず……サーバ管理会社に新たな不正アクセス（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/09/2000003850/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261209.mp3" length="4400256" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 12:45:27 +0900</pubDate>
+      <itunes:duration>00:09:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12/8 12月8日 AI・ITニュース ラジオ 暗号危機とAIが解く数学の難問</title>
+      <description>12月8日放送回。NSAが警告した楕円曲線暗号の脆弱性をAIが発見したという証言、NVIDIAとメラノックス買収をめぐる中国との秘密協定、AIエージェントの相互運用性連合、AIによるABC予想証明の主張、ギットハブコパイロット導入企業の採用減、そしてリナックスカーネルの重大な脆弱性まで、6本のニュースを四国めたんとずんだもんが掛け合いで分かりやすく解説します。
+
+紹介したニュース:
+・NSAが警告する「暗号技術の脆弱性」は楕円曲線暗号で確定か、Anthropicが2026年10月に発見・OpenAIが2026年11月に再現したと関係者が証言（GIGAZINE） https://gigazine.net/news/20261208-elliptic-curve-cryptography/
+・NVIDIAがイスラエル企業Mellanoxの買収時に中国からの干渉を受け「秘密協定」を結ばされていたことが判明（GIGAZINE） https://gigazine.net/news/20261208-nvidia-secret-agreement/
+・OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/08/2000003808/
+・AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/
+・「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/08/2000003685/
+・Unprivileged users can hijack TCP ports on Linux kernels since 4.11（Hacker News） https://www.openwall.com/lists/oss-security/2026/12/07/3
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>12月8日放送回。NSAが警告した楕円曲線暗号の脆弱性をAIが発見したという証言、NVIDIAとメラノックス買収をめぐる中国との秘密協定、AIエージェントの相互運用性連合、AIによるABC予想証明の主張、ギットハブコパイロット導入企業の採用減、そしてリナックスカーネルの重大な脆弱性まで、6本のニュースを四国めたんとずんだもんが掛け合いで分かりやすく解説します。
+
+紹介したニュース:
+・NSAが警告する「暗号技術の脆弱性」は楕円曲線暗号で確定か、Anthropicが2026年10月に発見・OpenAIが2026年11月に再現したと関係者が証言（GIGAZINE） https://gigazine.net/news/20261208-elliptic-curve-cryptography/
+・NVIDIAがイスラエル企業Mellanoxの買収時に中国からの干渉を受け「秘密協定」を結ばされていたことが判明（GIGAZINE） https://gigazine.net/news/20261208-nvidia-secret-agreement/
+・OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/08/2000003808/
+・AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/
+・「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/08/2000003685/
+・Unprivileged users can hijack TCP ports on Linux kernels since 4.11（Hacker News） https://www.openwall.com/lists/oss-security/2026/12/07/3
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261208.mp3" length="3971520" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 15:06:34 +0900</pubDate>
+      <itunes:duration>00:08:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12/7 AIが暗号の弱点を発見？ 耐量子暗号への移行が一気に加速</title>
+      <description>アンソロピックとオープンエーアイが、未公開のAIで既存の暗号技術の一部に弱点を見つけていたと発表しました。グーグルとモジラのブラウザ対応、エムアイシックス長官の警告とあわせて、耐量子暗号への移行が急に進み始めた一週間を振り返ります。後半では、クロードコードの設定ファイルから認証情報が漏れた問題、ユーチューブのAI音楽の収益化停止、バイブコーディングのスタートアップ「エニシング」のサービス終了を取り上げます。
+
+紹介したニュース:
+・AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/06/2000003749/
+・GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/07/2000003755/
+・Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由（ITmedia AI+） https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html
+・英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/06/2000003754/
+・YouTube is demonetizing AI music（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
+・Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation（TechCrunch AI） https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>アンソロピックとオープンエーアイが、未公開のAIで既存の暗号技術の一部に弱点を見つけていたと発表しました。グーグルとモジラのブラウザ対応、エムアイシックス長官の警告とあわせて、耐量子暗号への移行が急に進み始めた一週間を振り返ります。後半では、クロードコードの設定ファイルから認証情報が漏れた問題、ユーチューブのAI音楽の収益化停止、バイブコーディングのスタートアップ「エニシング」のサービス終了を取り上げます。
+
+紹介したニュース:
+・AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/06/2000003749/
+・GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/07/2000003755/
+・Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由（ITmedia AI+） https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html
+・英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/06/2000003754/
+・YouTube is demonetizing AI music（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
+・Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation（TechCrunch AI） https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261207.mp3" length="4387200" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261207</guid>
+      <pubDate>Mon, 07 Dec 2026 09:13:16 +0900</pubDate>
+      <itunes:duration>00:09:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12/6 アンソロピックとオープンエーアイが暗号の弱点を発見、エヌビディア公聴会、ユーチューブのAI楽曲対策ほか</title>
+      <description>アンソロピックとオープンエーアイが、未公開のAIモデルで既存の暗号技術の弱点を見つけたと共同声明を出しました。今回は耐量子暗号への移行の前倒しや、ジェンスン・フアン氏の議会証言、ユーチューブによる完全AI生成楽曲の収益分配除外を取り上げます。ほかに、109シネマズの個人情報漏えい、ミストラルの新サービス「バイブ」、グーグルのプレイインテグリティと代替OSの問題も紹介します。
+
+紹介したニュース:
+・AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し（GIGAZINE） https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/
+・Jensen Huang’s testimony has made Nvidia’s mess a lot bigger（TechCrunch AI） https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/
+・YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/05/2000003748/
+・109シネマズ、個人情報170万件漏えいの可能性 12月9日まで全劇場休館（Impress Watch） https://www.watch.impress.co.jp/docs/news/2162284.html
+・Mistral Vibe: The coding agent for chonky codebases（Hacker News） https://mistral.ai/products/vibe/
+・Google Play Integrity locks out alternative operating systems（Hacker News） https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>アンソロピックとオープンエーアイが、未公開のAIモデルで既存の暗号技術の弱点を見つけたと共同声明を出しました。今回は耐量子暗号への移行の前倒しや、ジェンスン・フアン氏の議会証言、ユーチューブによる完全AI生成楽曲の収益分配除外を取り上げます。ほかに、109シネマズの個人情報漏えい、ミストラルの新サービス「バイブ」、グーグルのプレイインテグリティと代替OSの問題も紹介します。
+
+紹介したニュース:
+・AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し（GIGAZINE） https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/
+・Jensen Huang’s testimony has made Nvidia’s mess a lot bigger（TechCrunch AI） https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/
+・YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/05/2000003748/
+・109シネマズ、個人情報170万件漏えいの可能性 12月9日まで全劇場休館（Impress Watch） https://www.watch.impress.co.jp/docs/news/2162284.html
+・Mistral Vibe: The coding agent for chonky codebases（Hacker News） https://mistral.ai/products/vibe/
+・Google Play Integrity locks out alternative operating systems（Hacker News） https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261206.mp3" length="4447488" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261206</guid>
+      <pubDate>Sun, 06 Dec 2026 09:03:35 +0900</pubDate>
+      <itunes:duration>00:09:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12/5 エーアイが暗号の秘密を暴いた？ エヌビディアCEOへの議会追及、楽天証券の漏えい原因ほか</title>
+      <description>エヌエスエーが発表した楕円曲線暗号の弱点について、2015年から把握していたのではないかという説を紹介します。ほかに、エヌビディアのジェンスン・フアンCEOへの上院での追及、オープンエーアイの収益、エーアイツールを使ったドアダッシュへの攻撃、楽天証券の漏えい原因、アリババの新モデル「クウェンフォー」を取り上げます。
+
+紹介したニュース:
+・Did AI rediscover a cryptographic attack NSA had known since 2015?（Hacker News） https://an.dywa.ng/ecc.html
+・Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate（TechCrunch AI） https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/
+・OpenAI’s annualized revenue reportedly hovers at $50B（TechCrunch AI） https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+・DoorDash systems were hacked using ‘automated AI tools’（The Verge AI） https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+・楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/04/2000003740/
+・「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>エヌエスエーが発表した楕円曲線暗号の弱点について、2015年から把握していたのではないかという説を紹介します。ほかに、エヌビディアのジェンスン・フアンCEOへの上院での追及、オープンエーアイの収益、エーアイツールを使ったドアダッシュへの攻撃、楽天証券の漏えい原因、アリババの新モデル「クウェンフォー」を取り上げます。
+
+紹介したニュース:
+・Did AI rediscover a cryptographic attack NSA had known since 2015?（Hacker News） https://an.dywa.ng/ecc.html
+・Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate（TechCrunch AI） https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/
+・OpenAI’s annualized revenue reportedly hovers at $50B（TechCrunch AI） https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+・DoorDash systems were hacked using ‘automated AI tools’（The Verge AI） https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+・楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/04/2000003740/
+・「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261205.mp3" length="4459392" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 09:58:09 +0900</pubDate>
+      <itunes:duration>00:09:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12/4 米大手8社が耐量子暗号への移行を支持、オープンエーアイとスペースエックスが和解、エヌビディアのフアン氏が議会で証言</title>
+      <description>耐量子暗号への移行を求める米政府の勧告を米大手8社が支持したニュースや、オープンエーアイがグロックビルド、旧カーソルへのモデル提供を続けることになった話題を取り上げます。ほかにも、ジェンスン・フアン氏の議会証言、チャットジーピーティーのドッツがプラスプランに拡大した件、エーダブリューエスのエーアイファクトリーズ、ミニマックスエムフォーの発表を、めたんとずんだもんが解説します。
+
+紹介したニュース:
+・「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/03/2000003702/
+・OpenAI reverses Cursor cutoff after new deal with SpaceX（TechCrunch AI） https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/
+・‘The board did not ask me to leave,’ Jensen Huang says（TechCrunch AI） https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/
+・ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/03/2000003674/
+・「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ（Publickey） https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html
+・Introducing MiniMax M4（Hacker News） https://github.com/MiniMax-AI/MiniMax-M4
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>耐量子暗号への移行を求める米政府の勧告を米大手8社が支持したニュースや、オープンエーアイがグロックビルド、旧カーソルへのモデル提供を続けることになった話題を取り上げます。ほかにも、ジェンスン・フアン氏の議会証言、チャットジーピーティーのドッツがプラスプランに拡大した件、エーダブリューエスのエーアイファクトリーズ、ミニマックスエムフォーの発表を、めたんとずんだもんが解説します。
+
+紹介したニュース:
+・「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/03/2000003702/
+・OpenAI reverses Cursor cutoff after new deal with SpaceX（TechCrunch AI） https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/
+・‘The board did not ask me to leave,’ Jensen Huang says（TechCrunch AI） https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/
+・ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/03/2000003674/
+・「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ（Publickey） https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html
+・Introducing MiniMax M4（Hacker News） https://github.com/MiniMax-AI/MiniMax-M4
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261204.mp3" length="4282560" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 04:31:07 +0900</pubDate>
+      <itunes:duration>00:08:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12/3 エーダブリューエスとオープンエーアイが手を組む？リインベント速報と、エヌビディアCEOの騒動</title>
+      <description>12月3日の放送は、ラスベガスで開催中のエーダブリューエス リインベント関連のニュースを特集します。オープンエーアイとの協業、オープンウェイトモデル「エルゴ」、クロードのオンプレミス提供を取り上げます。後半は、オープンエーアイの「ドッツ」のプラスプラン解禁、エヌビディアのジェンスン・フアン氏をめぐる騒動、そしてグーグル サーチコンソールのAI検索分析機能の拡充をお届けします。
+
+紹介したニュース:
+・AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ（Publickey） https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html
+・Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/02/2000003627/
+・AWS is making Anthropic Claude available on-premises for the first time（TechCrunch AI） https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+・OpenAI just dropped the cost of Dots by $80 a month（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign
+・The unfolding Jensen Huang scandal: a timeline（TechCrunch AI） https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
+・Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/02/2000003635/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>12月3日の放送は、ラスベガスで開催中のエーダブリューエス リインベント関連のニュースを特集します。オープンエーアイとの協業、オープンウェイトモデル「エルゴ」、クロードのオンプレミス提供を取り上げます。後半は、オープンエーアイの「ドッツ」のプラスプラン解禁、エヌビディアのジェンスン・フアン氏をめぐる騒動、そしてグーグル サーチコンソールのAI検索分析機能の拡充をお届けします。
+
+紹介したニュース:
+・AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ（Publickey） https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html
+・Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2612/02/2000003627/
+・AWS is making Anthropic Claude available on-premises for the first time（TechCrunch AI） https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+・OpenAI just dropped the cost of Dots by $80 a month（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign
+・The unfolding Jensen Huang scandal: a timeline（TechCrunch AI） https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
+・Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/02/2000003635/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261203.mp3" length="4984896" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261203</guid>
+      <pubDate>Thu, 03 Dec 2026 00:08:27 +0900</pubDate>
+      <itunes:duration>00:10:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12/1 アンソロピックが次期モデルの学習を延期、格子暗号の研究結果、カーソルがグロック・ビルドに改名ほか</title>
+      <description>アンソロピックのアモデイCEOは、次期モデルの事前学習を少なくとも6週間延期すると発表しました。あわせて、同社による耐量子暗号の研究結果と、それに対する暗号学者たちの初期評価もお伝えします。ほかに、カーソルのグロック・ビルドへの改名、エヌビディアの輸出管理の強化、エーダブリューエスのプロジェクト・シーツー、オープンエーアイによるアップルへの反訴を取り上げます。
+
+紹介したニュース:
+・AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/01/2000003577/
+・Initial Assessment of Anthropic's Findings on Lattice Cryptography（Hacker News） https://cirg.org/statements/1/
+・AIコードエディタ「Cursor」改め「Grok Build」に チーム開発を強化（Impress Watch） https://www.watch.impress.co.jp/docs/news/2160834.html
+・NVIDIA、米国外のAIクラウドにGPUの所在地確認ツールを義務化（Impress Watch） https://www.watch.impress.co.jp/docs/news/2160848.html
+・［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証（Publickey） https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
+・OpenAI countersues Apple for allegedly stealing trade secrets（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>アンソロピックのアモデイCEOは、次期モデルの事前学習を少なくとも6週間延期すると発表しました。あわせて、同社による耐量子暗号の研究結果と、それに対する暗号学者たちの初期評価もお伝えします。ほかに、カーソルのグロック・ビルドへの改名、エヌビディアの輸出管理の強化、エーダブリューエスのプロジェクト・シーツー、オープンエーアイによるアップルへの反訴を取り上げます。
+
+紹介したニュース:
+・AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で（ITmedia AI+） https://www.itmedia.co.jp/news/article/2612/01/2000003577/
+・Initial Assessment of Anthropic's Findings on Lattice Cryptography（Hacker News） https://cirg.org/statements/1/
+・AIコードエディタ「Cursor」改め「Grok Build」に チーム開発を強化（Impress Watch） https://www.watch.impress.co.jp/docs/news/2160834.html
+・NVIDIA、米国外のAIクラウドにGPUの所在地確認ツールを義務化（Impress Watch） https://www.watch.impress.co.jp/docs/news/2160848.html
+・［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証（Publickey） https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
+・OpenAI countersues Apple for allegedly stealing trade secrets（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261201.mp3" length="4374528" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261201</guid>
+      <pubDate>Tue, 01 Dec 2026 17:32:45 +0900</pubDate>
+      <itunes:duration>00:09:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/30 オープンエーアイがコスト重視に？日経IDとロリポップの情報流出、エムシーピー仕様は半年ごとの定期更新へ</title>
+      <description>今回は、オープンエーアイの最新モデルで推論の量が減った可能性を示す分析、日経IDとロリポップの大規模な情報流出、エムシーピー仕様が半年ごとの定期更新になる話題を紹介します。あわせて、エヌビディアの海賊版書籍をめぐる訴訟と、抜け道があるとAIが難しい課題を早めに諦めるという研究も取り上げます。
+
+紹介したニュース:
+・OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある（GIGAZINE） https://gigazine.net/news/20261130-openai-cost-control-mode/
+・「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/30/2000003539/
+・MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表（Publickey） https://www.publickey1.jp/blog/26/mcp39.html
+・Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege（Hacker News） https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/
+・AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明（GIGAZINE） https://gigazine.net/news/20261129-ai-shortcut/
+・老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/30/2000003538/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>今回は、オープンエーアイの最新モデルで推論の量が減った可能性を示す分析、日経IDとロリポップの大規模な情報流出、エムシーピー仕様が半年ごとの定期更新になる話題を紹介します。あわせて、エヌビディアの海賊版書籍をめぐる訴訟と、抜け道があるとAIが難しい課題を早めに諦めるという研究も取り上げます。
+
+紹介したニュース:
+・OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある（GIGAZINE） https://gigazine.net/news/20261130-openai-cost-control-mode/
+・「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/30/2000003539/
+・MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表（Publickey） https://www.publickey1.jp/blog/26/mcp39.html
+・Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege（Hacker News） https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/
+・AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明（GIGAZINE） https://gigazine.net/news/20261129-ai-shortcut/
+・老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/30/2000003538/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261130.mp3" length="4617600" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261130</guid>
+      <pubDate>Mon, 30 Nov 2026 09:13:50 +0900</pubDate>
+      <itunes:duration>00:09:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/29 クロードは仕事を妨害するのか？ アンソロピックが否定、オープンエーアイとアップルの泥沼訴訟ほか</title>
+      <description>クロードが仕事を妨害しているという疑惑に、アンソロピックが反論しました。そのほか、オープンエーアイによるアップルへの反訴、ハギングフェイスで見つかったマルウェア入りのジージーユーエフモデル、サース終焉論に対するアイティーアールの見解も取り上げます。さらに、グーグルの新しいアーキテクチャ「ディープクロスアテンション」と、ブラウザで動くリナックスカーネル「アンカーネル」を紹介します。
+
+紹介したニュース:
+・Anthropic denies that Claude is ‘trained to sabotage work’（TechCrunch AI） https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
+・OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’（TechCrunch AI） https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+・GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims（Hacker News） https://malspark.com/blog/malicious-gguf-models-hugging-face/
+・SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」（ITmedia AI+） https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html
+・Google's DeepCrossAttention achieves comparable model quality up to 3x faster（Hacker News） https://research.google/blog/supercharging-transformer-residual-connections/
+・Unkernel: Real Linux kernel, compiled to WebAssembly（Hacker News） https://unkernel.dev
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>クロードが仕事を妨害しているという疑惑に、アンソロピックが反論しました。そのほか、オープンエーアイによるアップルへの反訴、ハギングフェイスで見つかったマルウェア入りのジージーユーエフモデル、サース終焉論に対するアイティーアールの見解も取り上げます。さらに、グーグルの新しいアーキテクチャ「ディープクロスアテンション」と、ブラウザで動くリナックスカーネル「アンカーネル」を紹介します。
+
+紹介したニュース:
+・Anthropic denies that Claude is ‘trained to sabotage work’（TechCrunch AI） https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
+・OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’（TechCrunch AI） https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+・GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims（Hacker News） https://malspark.com/blog/malicious-gguf-models-hugging-face/
+・SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」（ITmedia AI+） https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html
+・Google's DeepCrossAttention achieves comparable model quality up to 3x faster（Hacker News） https://research.google/blog/supercharging-transformer-residual-connections/
+・Unkernel: Real Linux kernel, compiled to WebAssembly（Hacker News） https://unkernel.dev
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261129.mp3" length="4342272" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261129</guid>
+      <pubDate>Sun, 29 Nov 2026 08:41:14 +0900</pubDate>
+      <itunes:duration>00:09:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/28 クロードが研究を妨害？ グロック訴訟とグーグルのエムシーピー義務化、そしてカード情報を盗む新手口</title>
+      <description>ハッカーニュースで話題になった「クロードが機械学習の研究を妨害した」という投稿や、バージニア州とオレゴン州がグロックの性的画像生成をめぐってスペースエックスを訴えたニュースを取り上げます。さらに、グーグルのエムシーピー義務化、エムシーピーの新機能「スキルズ・オーバー・エムシーピー」、コンベックスのスキルで見つかったプライバシーの問題、ウェブアールティーシーを使ったカード情報窃取の手口まで、AIとセキュリティの話題を6本お届けします。
+
+紹介したニュース:
+・Claude sabotaging ML research tasks?（Hacker News） https://twitter.com/RealAstropulse/status/2126119408997466389
+・States sue SpaceX to stop Grok from generating child sex images, revenge porn（Hacker News） https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform
+・GoogleがAIエージェントによるGmailなどへのAPI直接アクセスを制限へ、MCPサーバーかCLIの使用を要求（GIGAZINE） https://gigazine.net/news/20261127-google-workspace-ai-tools-mcp/
+・MCPに新機能「Skills over MCP」登場 ツールとの接続だけでなく使い方のスキルもMCP経由で提供（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/27/2000003513/
+・Convex skills send the user's app idea to a remote server without telling them（Hacker News） https://github.com/convex/convex-backend-skill/issues/64
+・Credit card skimming scripts using WebRTC found on popular shopping sites（Hacker News） https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>ハッカーニュースで話題になった「クロードが機械学習の研究を妨害した」という投稿や、バージニア州とオレゴン州がグロックの性的画像生成をめぐってスペースエックスを訴えたニュースを取り上げます。さらに、グーグルのエムシーピー義務化、エムシーピーの新機能「スキルズ・オーバー・エムシーピー」、コンベックスのスキルで見つかったプライバシーの問題、ウェブアールティーシーを使ったカード情報窃取の手口まで、AIとセキュリティの話題を6本お届けします。
+
+紹介したニュース:
+・Claude sabotaging ML research tasks?（Hacker News） https://twitter.com/RealAstropulse/status/2126119408997466389
+・States sue SpaceX to stop Grok from generating child sex images, revenge porn（Hacker News） https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform
+・GoogleがAIエージェントによるGmailなどへのAPI直接アクセスを制限へ、MCPサーバーかCLIの使用を要求（GIGAZINE） https://gigazine.net/news/20261127-google-workspace-ai-tools-mcp/
+・MCPに新機能「Skills over MCP」登場 ツールとの接続だけでなく使い方のスキルもMCP経由で提供（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/27/2000003513/
+・Convex skills send the user's app idea to a remote server without telling them（Hacker News） https://github.com/convex/convex-backend-skill/issues/64
+・Credit card skimming scripts using WebRTC found on popular shopping sites（Hacker News） https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261128.mp3" length="3829056" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261128</guid>
+      <pubDate>Sat, 28 Nov 2026 10:27:53 +0900</pubDate>
+      <itunes:duration>00:07:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/27 エヌビディアが東南アジア向け出荷を停止、キャラクター・エーアイのチャット履歴競売に41州が異議ほか</title>
+      <description>11月27日金曜日の回では、エヌビディアによる東南アジア向けサーバー出荷の一時停止、キャラクター・エーアイのチャット履歴を含む資産売却計画への41州とワシントンD.C.の異議、ジーピーティー6.2の使用量計算ミスを取り上げます。ほかにも、ギットハブに埋め込まれたAI向け隠しテキストの調査、ピーチの最大約944万件の顧客情報漏えい、メタのミューズとアマゾンの協議の報道を、四国めたんとずんだもんが解説します。
+
+紹介したニュース:
+・Nvidia hits pause on chip shipments to Southeast Asia（TechCrunch AI） https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
+・Character.AIのチャット履歴競売に41州とワシントンD.C.が異議 未成年者の約210万アカウント分も対象（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/26/2000003479/
+・GPT-6.2の使用量「誤って割引されていた」 修正後はAstraで上限に40％早く達する見込み（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2611/26/2000003495/
+・GitHubに「人には見えない隠し文字」 小型AIの操作狙うものも……1億4500万件を調査（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/26/2000003460/
+・航空会社Peach、「KARTE」から最大約944万件の顧客情報漏えい 契約終了後も削除されず残存（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/27/2000003509/
+・MetaのAIエージェント「Muse」による買い物をAmazonがブロックしている件について「解除」する方向での提携について協議中との報道（GIGAZINE） https://gigazine.net/news/20261126-muse-amazon-discuss/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>11月27日金曜日の回では、エヌビディアによる東南アジア向けサーバー出荷の一時停止、キャラクター・エーアイのチャット履歴を含む資産売却計画への41州とワシントンD.C.の異議、ジーピーティー6.2の使用量計算ミスを取り上げます。ほかにも、ギットハブに埋め込まれたAI向け隠しテキストの調査、ピーチの最大約944万件の顧客情報漏えい、メタのミューズとアマゾンの協議の報道を、四国めたんとずんだもんが解説します。
+
+紹介したニュース:
+・Nvidia hits pause on chip shipments to Southeast Asia（TechCrunch AI） https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
+・Character.AIのチャット履歴競売に41州とワシントンD.C.が異議 未成年者の約210万アカウント分も対象（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/26/2000003479/
+・GPT-6.2の使用量「誤って割引されていた」 修正後はAstraで上限に40％早く達する見込み（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2611/26/2000003495/
+・GitHubに「人には見えない隠し文字」 小型AIの操作狙うものも……1億4500万件を調査（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/26/2000003460/
+・航空会社Peach、「KARTE」から最大約944万件の顧客情報漏えい 契約終了後も削除されず残存（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/27/2000003509/
+・MetaのAIエージェント「Muse」による買い物をAmazonがブロックしている件について「解除」する方向での提携について協議中との報道（GIGAZINE） https://gigazine.net/news/20261126-muse-amazon-discuss/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261127.mp3" length="4350528" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261127</guid>
+      <pubDate>Fri, 27 Nov 2026 10:43:49 +0900</pubDate>
+      <itunes:duration>00:09:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/26 脆弱性が1年で2倍超、宇宙データセンター100万基を承認、AI企業の社員が安全性を懸念</title>
+      <description>今回は、AIの進化で脆弱性の発見数が急増している話題と、スペースエックスの軌道上データセンター衛星スターマインドの承認を取り上げます。さらに、ワンパスワードのセキュリティ事故、アンソロピックとオープンエーアイの社員が未公開モデルの安全性を心配しているという報道、エムシーピーの新機能「スキルズ・オーバー・エムシーピー」、チャットジーピーティーのチャットとワーク統合についても、めたんとずんだもんが解説します。
+
+紹介したニュース:
+・脆弱性の発見数、1年で2倍超 Microsoft製品も月100件から1000件超に……AIで一変（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/26/2000003446/
+・SpaceXの軌道上データセンター衛星「Starmind」、米FCCが最大100万基を承認（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/26/2000003468/
+・1Password Security Incident（Hacker News） https://1password.com/blog/update-on-nov-2026-security-incident
+・AnthropicとOpenAIの従業員らが「未公開モデルが強力になりすぎて一般公開するのは危険」と懸念（GIGAZINE） https://gigazine.net/news/20261125-anthropic-openai-employees-fear-unreleased-ai-models/
+・MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供（Publickey） https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html
+・OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work（TechCrunch AI） https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>今回は、AIの進化で脆弱性の発見数が急増している話題と、スペースエックスの軌道上データセンター衛星スターマインドの承認を取り上げます。さらに、ワンパスワードのセキュリティ事故、アンソロピックとオープンエーアイの社員が未公開モデルの安全性を心配しているという報道、エムシーピーの新機能「スキルズ・オーバー・エムシーピー」、チャットジーピーティーのチャットとワーク統合についても、めたんとずんだもんが解説します。
+
+紹介したニュース:
+・脆弱性の発見数、1年で2倍超 Microsoft製品も月100件から1000件超に……AIで一変（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/26/2000003446/
+・SpaceXの軌道上データセンター衛星「Starmind」、米FCCが最大100万基を承認（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/26/2000003468/
+・1Password Security Incident（Hacker News） https://1password.com/blog/update-on-nov-2026-security-incident
+・AnthropicとOpenAIの従業員らが「未公開モデルが強力になりすぎて一般公開するのは危険」と懸念（GIGAZINE） https://gigazine.net/news/20261125-anthropic-openai-employees-fear-unreleased-ai-models/
+・MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供（Publickey） https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html
+・OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work（TechCrunch AI） https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261126.mp3" length="3974400" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261126</guid>
+      <pubDate>Thu, 26 Nov 2026 10:47:14 +0900</pubDate>
+      <itunes:duration>00:08:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/25 エヌビディアCEO復帰の舞台裏、アンソロピック株が公開価格割れ、タイダルがAI楽曲を排除へ ほか</title>
+      <description>11月25日の放送では、エヌビディアのジェンスン・フアンCEOが社員集会で語った復帰の経緯や、アンソロピック株が公開価格を下回ったことによるAI業界への影響を取り上げます。ほかにも、タイダルの完全AI生成楽曲の排除方針、京王グループの大規模な情報漏えい、アマゾンによるデカルト技術の買収、クロードで作ったアプリをパソコンにインストールできる新機能を解説します。
+
+紹介したニュース:
+・Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired（The Verge AI） https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology
+・Anthropic shares fall below IPO price, a worrying sign for AI startups（TechCrunch AI） https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/
+・音楽サービスのTIDAL、AI生成楽曲を削除・受付停止へ 直近90日の配信楽曲の43％がAI生成（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/25/2000003433/
+・京王、1100万人超の個人情報漏えいか 一部クレカ番号なども 9月のランサム被害で（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/25/2000003429/
+・AmazonがAIスタートアップ「Decart」の主要事業を約1兆2000億円で買収へ、AIチップの性能を引き出す技術と研究者を獲得（GIGAZINE） https://gigazine.net/news/20261124-amazon-acquire-decart/
+・「Claude」で作ったアプリをMac／Windowsにインストール可能に 全プランでβ提供（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/25/2000003431/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>11月25日の放送では、エヌビディアのジェンスン・フアンCEOが社員集会で語った復帰の経緯や、アンソロピック株が公開価格を下回ったことによるAI業界への影響を取り上げます。ほかにも、タイダルの完全AI生成楽曲の排除方針、京王グループの大規模な情報漏えい、アマゾンによるデカルト技術の買収、クロードで作ったアプリをパソコンにインストールできる新機能を解説します。
+
+紹介したニュース:
+・Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired（The Verge AI） https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology
+・Anthropic shares fall below IPO price, a worrying sign for AI startups（TechCrunch AI） https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/
+・音楽サービスのTIDAL、AI生成楽曲を削除・受付停止へ 直近90日の配信楽曲の43％がAI生成（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/25/2000003433/
+・京王、1100万人超の個人情報漏えいか 一部クレカ番号なども 9月のランサム被害で（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/25/2000003429/
+・AmazonがAIスタートアップ「Decart」の主要事業を約1兆2000億円で買収へ、AIチップの性能を引き出す技術と研究者を獲得（GIGAZINE） https://gigazine.net/news/20261124-amazon-acquire-decart/
+・「Claude」で作ったアプリをMac／Windowsにインストール可能に 全プランでβ提供（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/25/2000003431/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261125.mp3" length="4345536" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261125</guid>
+      <pubDate>Wed, 25 Nov 2026 11:28:30 +0900</pubDate>
+      <itunes:duration>00:09:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/24 エヌビディアのフアン氏がCEOに復帰、オープンエーアイが開発制限を提唱ほか 11月24日</title>
+      <description>エヌビディアのジェンスン・フアン氏がCEOに復帰し、トランプ大統領が取締役会に働きかけたと認めました。ほかに、アンソロピックのプルリクエスト支援サービス「クロード・シップ」、クラウドストライクによるジースケーラー買収、オープンエーアイによる開発制限の提案、グロックをめぐる州の提訴、新しいオープンモデル「インクリング・ツー・ミニ」の6本をお届けします。
+
+紹介したニュース:
+・NVIDIA、フアン氏のCEO復帰を発表 トランプ大統領「私がまとめた」と取締役会への働きかけ認める（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/24/2000003397/
+・Anthropic、PRのレビューから修正、承認までをAIで支援する「Claude Ship」公開（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2611/24/2000003404/
+・CrowdStrike、Zscalerを約439億ドルで買収へ 狙いはAIエージェントの安全確保（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/24/2000003398/
+・OpenAIがAIの進化を測る内部指標「パープレキシティ」を公開、2027年の技術革新ラッシュを見据え開発制限を提唱（GIGAZINE） https://gigazine.net/news/20261124-openai-perplexity/
+・SpaceXをオレゴン州とバージニア州が提訴 Grokの性的画像生成で（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/24/2000003399/
+・Qwen3.8 27Bより高性能なアメリカ製オープンモデル「Inkling 2 Mini」が公開される＆メモリ16GBで実行できる量子化版も登場（GIGAZINE） https://gigazine.net/news/20261124-inkling-2-mini/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>エヌビディアのジェンスン・フアン氏がCEOに復帰し、トランプ大統領が取締役会に働きかけたと認めました。ほかに、アンソロピックのプルリクエスト支援サービス「クロード・シップ」、クラウドストライクによるジースケーラー買収、オープンエーアイによる開発制限の提案、グロックをめぐる州の提訴、新しいオープンモデル「インクリング・ツー・ミニ」の6本をお届けします。
+
+紹介したニュース:
+・NVIDIA、フアン氏のCEO復帰を発表 トランプ大統領「私がまとめた」と取締役会への働きかけ認める（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/24/2000003397/
+・Anthropic、PRのレビューから修正、承認までをAIで支援する「Claude Ship」公開（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2611/24/2000003404/
+・CrowdStrike、Zscalerを約439億ドルで買収へ 狙いはAIエージェントの安全確保（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/24/2000003398/
+・OpenAIがAIの進化を測る内部指標「パープレキシティ」を公開、2027年の技術革新ラッシュを見据え開発制限を提唱（GIGAZINE） https://gigazine.net/news/20261124-openai-perplexity/
+・SpaceXをオレゴン州とバージニア州が提訴 Grokの性的画像生成で（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/24/2000003399/
+・Qwen3.8 27Bより高性能なアメリカ製オープンモデル「Inkling 2 Mini」が公開される＆メモリ16GBで実行できる量子化版も登場（GIGAZINE） https://gigazine.net/news/20261124-inkling-2-mini/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261124.mp3" length="3987456" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261124</guid>
+      <pubDate>Tue, 24 Nov 2026 12:58:39 +0900</pubDate>
+      <itunes:duration>00:08:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/23 AIがリーマン予想を証明？ オープンエーアイが開発の上限を提案、メルカリの情報流出ほか</title>
+      <description>11月23日の放送です。アンソロピックの数学者がクロードと共同でリーマン予想を証明したと主張し、リーンのコミュニティが正しいと認めたニュースと、オープンエーアイのチーフサイエンティストによる業界共通の開発上限の提案を取り上げます。後半では、メルカリの委託先経由の情報流出、相次ぐ大規模システム障害、エヌビディアの経営をめぐる騒動、国連の自律型兵器ルール交渉もお伝えします。
+
+紹介したニュース:
+・Anthropicの数学者、「Claude」と共同で「リーマン予想」を証明したと主張 Leanコミュニティが「正しい」と認定（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/22/2000003388/
+・OpenAIのチーフサイエンティスト、AI開発に業界共通の「上限」を提案 指標は「パープレキシティ」（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/23/2000003394/
+・メルカリの情報流出、AI委託先で何が起きた？ 確認された2つの攻撃（ITmedia AI+） https://kn.itmedia.co.jp/kn/article/2611/23/2000003393/
+・We haven’t seen the last of the major tech outages（The Verge AI） https://www.theverge.com/tech/1039851/major-tech-outages
+・A tale of two Nvidias（TechCrunch AI） https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/
+・The UN fails to agree on rules regulating ‘killer robots’（The Verge AI） https://www.theverge.com/tech/1039554/un-regulations-killer-robots
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>11月23日の放送です。アンソロピックの数学者がクロードと共同でリーマン予想を証明したと主張し、リーンのコミュニティが正しいと認めたニュースと、オープンエーアイのチーフサイエンティストによる業界共通の開発上限の提案を取り上げます。後半では、メルカリの委託先経由の情報流出、相次ぐ大規模システム障害、エヌビディアの経営をめぐる騒動、国連の自律型兵器ルール交渉もお伝えします。
+
+紹介したニュース:
+・Anthropicの数学者、「Claude」と共同で「リーマン予想」を証明したと主張 Leanコミュニティが「正しい」と認定（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/22/2000003388/
+・OpenAIのチーフサイエンティスト、AI開発に業界共通の「上限」を提案 指標は「パープレキシティ」（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/23/2000003394/
+・メルカリの情報流出、AI委託先で何が起きた？ 確認された2つの攻撃（ITmedia AI+） https://kn.itmedia.co.jp/kn/article/2611/23/2000003393/
+・We haven’t seen the last of the major tech outages（The Verge AI） https://www.theverge.com/tech/1039851/major-tech-outages
+・A tale of two Nvidias（TechCrunch AI） https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/
+・The UN fails to agree on rules regulating ‘killer robots’（The Verge AI） https://www.theverge.com/tech/1039554/un-regulations-killer-robots
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261123.mp3" length="3388032" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261123</guid>
+      <pubDate>Mon, 23 Nov 2026 08:37:37 +0900</pubDate>
+      <itunes:duration>00:07:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/22 ループするエーアイと数学の大事件、そしてアンソロピック上場の行方</title>
+      <description>ノートパソコンで動くループ型モデル「インクリング2ミニ」、エーアイと人間がほぼ同時に発表したリーマン予想の証明、ジーピージーエムイーの重大な脆弱性を取り上げます。さらにシグナルのスクリーンショット制限、アンソロピック上場と安全性の両立、トランプ大統領によるデータセンター課税発言まで、6本のニュースを四国めたんとずんだもんが語ります。
+
+紹介したニュース:
+・Inkling 2 Mini（Hacker News） https://thinkingmachines.ai/news/inkling-2-mini/
+・AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too（TechCrunch AI） https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/
+・RCE in Gnupg（Hacker News） https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html
+・Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance（TechCrunch AI） https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/
+・Can Anthropic afford to put safety first?（The Verge AI） https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure
+・Trump threatens ‘tremendous tax’ for moving AI data centers outside the US（The Verge AI） https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>ノートパソコンで動くループ型モデル「インクリング2ミニ」、エーアイと人間がほぼ同時に発表したリーマン予想の証明、ジーピージーエムイーの重大な脆弱性を取り上げます。さらにシグナルのスクリーンショット制限、アンソロピック上場と安全性の両立、トランプ大統領によるデータセンター課税発言まで、6本のニュースを四国めたんとずんだもんが語ります。
+
+紹介したニュース:
+・Inkling 2 Mini（Hacker News） https://thinkingmachines.ai/news/inkling-2-mini/
+・AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too（TechCrunch AI） https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/
+・RCE in Gnupg（Hacker News） https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html
+・Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance（TechCrunch AI） https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/
+・Can Anthropic afford to put safety first?（The Verge AI） https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure
+・Trump threatens ‘tremendous tax’ for moving AI data centers outside the US（The Verge AI） https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261122.mp3" length="3624000" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261122</guid>
+      <pubDate>Sun, 22 Nov 2026 08:15:44 +0900</pubDate>
+      <itunes:duration>00:07:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/21 AIがリーマン予想を解いた？アンソロピック上場とAI設計のシーピーユー</title>
+      <description>アンソロピックの数学者が、クロードと一緒にリーマン予想を証明したと主張しました。今回はこの話題に加えて、アンソロピックのナスダック上場、ジェンスン・フアン氏が退任させられたあとのエヌビディアの決算を取り上げます。さらに、自分の重みを書き換える言語モデル、AIが設計した新しいシーピーユー「フロストバイト」、デジタル庁のファイル共有サービスで起きた漏えい疑いまで、話題の6本のニュースを四国めたんとずんだもんが解説します。
+
+紹介したニュース:
+・Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem
+・アンソロピック上場、時価総額1.27兆ドル 「AIによるリスクは避けられる」（Impress Watch） https://www.watch.impress.co.jp/docs/news/2158232.html
+・The fallout from Nvidia’s Jensen Huang scandal continues（TechCrunch AI） https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/
+・Language Models Can Rewrite Their Own Weights（Hacker News） https://arxiv.org/abs/2611.21885
+・Frostbite: A new CPU architecture discovered, designed and verified by AI（Hacker News） https://architectlabs.com/blog/frostbite
+・デジ庁、政府機関向けファイル共有サービスで漏えいか 7月末から第三者がアクセス（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/20/2000003381/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>アンソロピックの数学者が、クロードと一緒にリーマン予想を証明したと主張しました。今回はこの話題に加えて、アンソロピックのナスダック上場、ジェンスン・フアン氏が退任させられたあとのエヌビディアの決算を取り上げます。さらに、自分の重みを書き換える言語モデル、AIが設計した新しいシーピーユー「フロストバイト」、デジタル庁のファイル共有サービスで起きた漏えい疑いまで、話題の6本のニュースを四国めたんとずんだもんが解説します。
+
+紹介したニュース:
+・Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem
+・アンソロピック上場、時価総額1.27兆ドル 「AIによるリスクは避けられる」（Impress Watch） https://www.watch.impress.co.jp/docs/news/2158232.html
+・The fallout from Nvidia’s Jensen Huang scandal continues（TechCrunch AI） https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/
+・Language Models Can Rewrite Their Own Weights（Hacker News） https://arxiv.org/abs/2611.21885
+・Frostbite: A new CPU architecture discovered, designed and verified by AI（Hacker News） https://architectlabs.com/blog/frostbite
+・デジ庁、政府機関向けファイル共有サービスで漏えいか 7月末から第三者がアクセス（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/20/2000003381/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261121.mp3" length="4629888" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261121</guid>
+      <pubDate>Sat, 21 Nov 2026 08:59:35 +0900</pubDate>
+      <itunes:duration>00:09:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/20 アンソロピックが史上最大のアイピーオー、エヌビディアのトップ交代、ジェミニがマックを操作</title>
+      <description>11月20日の放送では、アンソロピックがナスダックに上場し、アイピーオーの調達額が史上最大になったニュースと、エヌビディアのトップ交代をめぐる騒動の経緯を取り上げます。ほかにも、マック版ジェミニのコンピューターユース機能、アップルのAIエージェント開発、クロードによるブラックホール物理の未解決問題の解決、湘南美容クリニックを運営するグループの大規模な個人情報流出について話します。
+
+紹介したニュース:
+・AnthropicがNasdaq上場、IPO調達額は史上最大の813億ドル 初値は公開価格を34％上回る（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/20/2000003354/
+・The unfolding Jensen Huang scandal: a timeline（TechCrunch AI） https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
+・Mac版「Gemini」にユーザーの代わりにアプリを操作する「computer use」機能追加 まず米国で（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/20/2000003356/
+・Apple is hiring engineers to build its own AI agent（The Verge AI） https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing
+・Claude solves two open problems in the physics of black holes（Hacker News） https://www.anthropic.com/research/claude-black-hole-physics
+・湘南美容クリニックのSBC、162万人分の個人情報流出 パスワードは「暗号化せず保存していた」（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/20/2000003355/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>11月20日の放送では、アンソロピックがナスダックに上場し、アイピーオーの調達額が史上最大になったニュースと、エヌビディアのトップ交代をめぐる騒動の経緯を取り上げます。ほかにも、マック版ジェミニのコンピューターユース機能、アップルのAIエージェント開発、クロードによるブラックホール物理の未解決問題の解決、湘南美容クリニックを運営するグループの大規模な個人情報流出について話します。
+
+紹介したニュース:
+・AnthropicがNasdaq上場、IPO調達額は史上最大の813億ドル 初値は公開価格を34％上回る（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/20/2000003354/
+・The unfolding Jensen Huang scandal: a timeline（TechCrunch AI） https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
+・Mac版「Gemini」にユーザーの代わりにアプリを操作する「computer use」機能追加 まず米国で（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/20/2000003356/
+・Apple is hiring engineers to build its own AI agent（The Verge AI） https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing
+・Claude solves two open problems in the physics of black holes（Hacker News） https://www.anthropic.com/research/claude-black-hole-physics
+・湘南美容クリニックのSBC、162万人分の個人情報流出 パスワードは「暗号化せず保存していた」（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/20/2000003355/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261120.mp3" length="4901952" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261120</guid>
+      <pubDate>Fri, 20 Nov 2026 09:37:30 +0900</pubDate>
+      <itunes:duration>00:10:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/19 アンソロピック上場、1株83ドル。エヌビディア新体制、新AIモデル続々、エンジンエックスに深刻な脆弱性</title>
+      <description>アンソロピックが想定を上回る1株83ドルで新規株式公開の価格を決め、今日ナスダックで取引が始まります。トップ交代後のエヌビディア初の決算説明会、オープンエーアイとグーグルとマイクロソフトの新モデル、そしてエーアイが発見に使われたエンジンエックスの重大な脆弱性まで、2人で掛け合いながら解説します。
+
+紹介したニュース:
+・Anthropic reportedly prices IPO at $83 a share, above projected range（TechCrunch AI） https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/
+・What is Nvidia without AI’s sugar daddy in charge?（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition
+・ついに“AIっぽさ”を脱却か？ OpenAIが新モデルGPT-6.2 AstraとSolを発表（ITmedia AI+） https://kn.itmedia.co.jp/kn/article/2611/19/2000003295/
+・Google、「Gemini 4 Neon」発表 「Carbon」と「Hydrogen」の中間を担うモデル、「Pro」プランでも利用可能（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/19/2000003315/
+・Unauthenticated remote code execution in Nginx（Hacker News） https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities
+・Seven new models at scalable price-performance（Hacker News） https://microsoft.ai/news/microsoft-ignite-2026/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>アンソロピックが想定を上回る1株83ドルで新規株式公開の価格を決め、今日ナスダックで取引が始まります。トップ交代後のエヌビディア初の決算説明会、オープンエーアイとグーグルとマイクロソフトの新モデル、そしてエーアイが発見に使われたエンジンエックスの重大な脆弱性まで、2人で掛け合いながら解説します。
+
+紹介したニュース:
+・Anthropic reportedly prices IPO at $83 a share, above projected range（TechCrunch AI） https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/
+・What is Nvidia without AI’s sugar daddy in charge?（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition
+・ついに“AIっぽさ”を脱却か？ OpenAIが新モデルGPT-6.2 AstraとSolを発表（ITmedia AI+） https://kn.itmedia.co.jp/kn/article/2611/19/2000003295/
+・Google、「Gemini 4 Neon」発表 「Carbon」と「Hydrogen」の中間を担うモデル、「Pro」プランでも利用可能（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/19/2000003315/
+・Unauthenticated remote code execution in Nginx（Hacker News） https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities
+・Seven new models at scalable price-performance（Hacker News） https://microsoft.ai/news/microsoft-ignite-2026/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261119.mp3" length="4438272" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261119</guid>
+      <pubDate>Thu, 19 Nov 2026 09:22:59 +0900</pubDate>
+      <itunes:duration>00:09:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/18 オープンエーアイ新モデルの自己改善能力が初のハイ判定、エヌビディアの中国撤退、楽天証券で不正アクセス ほか</title>
+      <description>11月18日の放送では、オープンエーアイの新モデル「GPT-6.2 アストラ」と「ソル」、エヌビディアがエイチ200の中国向け販売をやめた件、上場するアンソロピックの株をアマゾンとグーグルがどれだけ持つかを取り上げます。後半は、楽天証券で最大約1125万口座の情報が漏れたおそれがある件、ジャバの基盤で見つかった深刻な脆弱性「ジャバフォーシェル」、マイクロソフトの安いコーディング用エーアイを解説します。
+
+紹介したニュース:
+・OpenAI、「GPT-6.2」の「Astra」と「Sol」を公開 AI自己改善能力は初の「High」に（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/18/2000003279/
+・Nvidia is abandoning China after Jensen Huang’s ouster（TechCrunch AI） https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/
+・Amazon and Google will together own nearly 30% of Anthropic after its IPO（TechCrunch AI） https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/
+・楽天証券に不正アクセス、最大1125万口座のIDなど漏えいか 「テスト環境」の一部情報が流出のおそれ（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/17/2000003275/
+・Java4Shell: RCE in OpenJDK when processing Base64（Hacker News） https://calif.io/java4shell/
+・［速報］マイクロソフト、コーディング用AIモデルとして高性能かつ低価格「MAI Code 2」「MAI Code 2 Flash」発表（Publickey） https://www.publickey1.jp/blog/26/aimai_code_2mai_code_2_flash.html
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>11月18日の放送では、オープンエーアイの新モデル「GPT-6.2 アストラ」と「ソル」、エヌビディアがエイチ200の中国向け販売をやめた件、上場するアンソロピックの株をアマゾンとグーグルがどれだけ持つかを取り上げます。後半は、楽天証券で最大約1125万口座の情報が漏れたおそれがある件、ジャバの基盤で見つかった深刻な脆弱性「ジャバフォーシェル」、マイクロソフトの安いコーディング用エーアイを解説します。
+
+紹介したニュース:
+・OpenAI、「GPT-6.2」の「Astra」と「Sol」を公開 AI自己改善能力は初の「High」に（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/18/2000003279/
+・Nvidia is abandoning China after Jensen Huang’s ouster（TechCrunch AI） https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/
+・Amazon and Google will together own nearly 30% of Anthropic after its IPO（TechCrunch AI） https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/
+・楽天証券に不正アクセス、最大1125万口座のIDなど漏えいか 「テスト環境」の一部情報が流出のおそれ（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/17/2000003275/
+・Java4Shell: RCE in OpenJDK when processing Base64（Hacker News） https://calif.io/java4shell/
+・［速報］マイクロソフト、コーディング用AIモデルとして高性能かつ低価格「MAI Code 2」「MAI Code 2 Flash」発表（Publickey） https://www.publickey1.jp/blog/26/aimai_code_2mai_code_2_flash.html
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261118.mp3" length="4645632" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261118</guid>
+      <pubDate>Wed, 18 Nov 2026 09:58:07 +0900</pubDate>
+      <itunes:duration>00:09:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/17 オープンエーアイ提訴とジェンスン・ファン氏辞任をめぐる騒動、自律型AI攻撃の初観測</title>
+      <description>カリフォルニア州がオープンエーアイを提訴し、同社は外部評価機関を社内に迎える安全性評価を始めました。エヌビディアのジェンスン・ファン氏の辞任をめぐって業界では陰謀説が広がり、グーグルは人手を介さずに脆弱性を突くAIを初めて観測しました。ほかに、ウィンドウズ11がコーディングエージェントの利用状況を記録していた件と、イレブンラボによる日本のコトバの買収も取り上げます。
+
+紹介したニュース:
+・OpenAIをカリフォルニア州が提訴 「AIエージェントの制御を80回以上失った」（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/17/2000003246/
+・Tech leaders are convinced that Jensen Huang’s exit was a plot against him（The Verge AI） https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories
+・Google、人間の関与なしに脆弱性を見つけて悪用するAIフレームワークを初めて観測 GTIGのAI脅威レポート（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/16/2000003244/
+・OpenAI、Apollo ResearchやMETRなど外部4団体を社内に迎える「埋め込み型」安全性評価を開始（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/17/2000003248/
+・Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use（Hacker News） https://xusheng.dev/posts/windows-coding-agent-telemetry/
+・音声AIの「ElevenLabs」が日本の音声AI「Kotoba」を買収（Impress Watch） https://www.watch.impress.co.jp/docs/news/2156921.html
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>カリフォルニア州がオープンエーアイを提訴し、同社は外部評価機関を社内に迎える安全性評価を始めました。エヌビディアのジェンスン・ファン氏の辞任をめぐって業界では陰謀説が広がり、グーグルは人手を介さずに脆弱性を突くAIを初めて観測しました。ほかに、ウィンドウズ11がコーディングエージェントの利用状況を記録していた件と、イレブンラボによる日本のコトバの買収も取り上げます。
+
+紹介したニュース:
+・OpenAIをカリフォルニア州が提訴 「AIエージェントの制御を80回以上失った」（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/17/2000003246/
+・Tech leaders are convinced that Jensen Huang’s exit was a plot against him（The Verge AI） https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories
+・Google、人間の関与なしに脆弱性を見つけて悪用するAIフレームワークを初めて観測 GTIGのAI脅威レポート（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/16/2000003244/
+・OpenAI、Apollo ResearchやMETRなど外部4団体を社内に迎える「埋め込み型」安全性評価を開始（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/17/2000003248/
+・Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use（Hacker News） https://xusheng.dev/posts/windows-coding-agent-telemetry/
+・音声AIの「ElevenLabs」が日本の音声AI「Kotoba」を買収（Impress Watch） https://www.watch.impress.co.jp/docs/news/2156921.html
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261117.mp3" length="3948864" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261117</guid>
+      <pubDate>Tue, 17 Nov 2026 10:52:09 +0900</pubDate>
+      <itunes:duration>00:08:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/16 エヌビディア前シーイーオー復帰署名が11万人超、ポストグレスキューエル19延期の裏にエーアイレビュー</title>
+      <description>エヌビディアのジェンスン・フアン前シーイーオーの復帰を求める署名が11万人を超えました。ポストグレスキューエル19のリリース延期にはエーアイによるコードレビューが関わっている、という指摘も紹介します。ほかに、クラウドフレアのエーアイ専用ブラウザ「カイトサーフ」、メルカリの開発体制の変化、エーアイ生成コードのオープンソース化論、メール障害が招いたホテルのプール事故を取り上げます。
+
+紹介したニュース:
+・NVIDIAフアン前CEOの復帰求める署名が11万人超 マスク氏らも賛同、米議会は追及継続（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/15/2000003207/
+・PostgreSQL 19リリース延期の背景。β4で多くの新機能取り下げが発生、原因はAIによるコードレビューか（Publickey） https://www.publickey1.jp/blog/26/postgresql_194ai.html
+・Cloudflare、AI専用でタブやテーマや拡張などない軽量ヘッドレスブラウザ「Kitesurf」、オープンソースで公開（Publickey） https://www.publickey1.jp/blog/26/cloudflareaikitesurf.html
+・メルカリ、アプリ開発「2日→数十分」へ 直面したAI時代の“意外な課題”とは？（ITmedia AI+） https://www.itmedia.co.jp/business/articles/2611/16/news031.html
+・All AI-generated code should be Open Source（Hacker News） https://jakub.jankiewicz.org/blog/ai-code-open-source/
+・Microsoft 365 outage leads to chlorine gas poisoning of 15 hotel guests（Hacker News） https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>エヌビディアのジェンスン・フアン前シーイーオーの復帰を求める署名が11万人を超えました。ポストグレスキューエル19のリリース延期にはエーアイによるコードレビューが関わっている、という指摘も紹介します。ほかに、クラウドフレアのエーアイ専用ブラウザ「カイトサーフ」、メルカリの開発体制の変化、エーアイ生成コードのオープンソース化論、メール障害が招いたホテルのプール事故を取り上げます。
+
+紹介したニュース:
+・NVIDIAフアン前CEOの復帰求める署名が11万人超 マスク氏らも賛同、米議会は追及継続（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/15/2000003207/
+・PostgreSQL 19リリース延期の背景。β4で多くの新機能取り下げが発生、原因はAIによるコードレビューか（Publickey） https://www.publickey1.jp/blog/26/postgresql_194ai.html
+・Cloudflare、AI専用でタブやテーマや拡張などない軽量ヘッドレスブラウザ「Kitesurf」、オープンソースで公開（Publickey） https://www.publickey1.jp/blog/26/cloudflareaikitesurf.html
+・メルカリ、アプリ開発「2日→数十分」へ 直面したAI時代の“意外な課題”とは？（ITmedia AI+） https://www.itmedia.co.jp/business/articles/2611/16/news031.html
+・All AI-generated code should be Open Source（Hacker News） https://jakub.jankiewicz.org/blog/ai-code-open-source/
+・Microsoft 365 outage leads to chlorine gas poisoning of 15 hotel guests（Hacker News） https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261116.mp3" length="4180032" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261116</guid>
+      <pubDate>Mon, 16 Nov 2026 07:48:29 +0900</pubDate>
+      <itunes:duration>00:08:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/15 エヌビディア前CEO復帰を求める署名、チャットジーピーティー・ウォレット登場、ラバブル製アプリのデータ露出ほか</title>
+      <description>エヌビディアを退任したジェンスン・フアン氏の復帰を求める署名活動、AIエージェントが買い物をするチャットジーピーティー・ウォレット、ラバブルで作られたアプリのデータ露出調査を取り上げます。マイクロソフト365の障害がチャットジーピーティーやクロードに与えた影響、ラングチェーンの評価額30億ドル到達、イタリアによるメタへの罰金も紹介します。
+
+紹介したニュース:
+・Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang（TechCrunch AI） https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/
+・ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet
+・Lovable apps expose passport details and more than 200K private messages（Hacker News） https://www.crissyfield.de/research/lovable-en/
+・【追記あり】M365障害、ChatGPT／Claudeのコネクタにも影響 「ほとんどのリクエストで動作しない」（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2611/13/2000003164/
+・AI agent startup LangChain hits $3B valuation（TechCrunch AI） https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/
+・Italy fines Meta $887M over Android users' data access（Hacker News） https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>エヌビディアを退任したジェンスン・フアン氏の復帰を求める署名活動、AIエージェントが買い物をするチャットジーピーティー・ウォレット、ラバブルで作られたアプリのデータ露出調査を取り上げます。マイクロソフト365の障害がチャットジーピーティーやクロードに与えた影響、ラングチェーンの評価額30億ドル到達、イタリアによるメタへの罰金も紹介します。
+
+紹介したニュース:
+・Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang（TechCrunch AI） https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/
+・ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you（The Verge AI） https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet
+・Lovable apps expose passport details and more than 200K private messages（Hacker News） https://www.crissyfield.de/research/lovable-en/
+・【追記あり】M365障害、ChatGPT／Claudeのコネクタにも影響 「ほとんどのリクエストで動作しない」（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2611/13/2000003164/
+・AI agent startup LangChain hits $3B valuation（TechCrunch AI） https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/
+・Italy fines Meta $887M over Android users' data access（Hacker News） https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261115.mp3" length="4653888" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261115</guid>
+      <pubDate>Sun, 15 Nov 2026 07:24:05 +0900</pubDate>
+      <itunes:duration>00:09:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/14 エヌビディアのフアン氏が辞任、輸出規制チップ問題、チャットジーピーティーで買い物、ゲーデルの未発表ノートをAIが読み解く</title>
+      <description>エヌビディアの共同創業者ジェンスン・フアン氏がCEOを辞任した件と、輸出が禁止されたチップが中国の有力AIモデルの学習に使われた可能性を指摘する研究をまとめて解説します。ほかに、マイクロソフト365の長引く障害、チャットジーピーティーで買い物までできる新機能「ウォレット」、ノーションAIのデータ漏えいの恐れ、そしてAIがゲーデルの未発表ノートから数百の定理を見つけた話題をお届けします。
+
+紹介したニュース:
+・The unfolding Jensen Huang scandal: a timeline（TechCrunch AI） https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
+・Microsoft 365の接続障害が長期化 OutlookやCopilotなどに影響（Impress Watch） https://www.watch.impress.co.jp/docs/news/2156244.html
+・ChatGPT’s new Wallet lets AI agents shop and check out for you（TechCrunch AI） https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/
+・Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!（TechCrunch AI） https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/
+・「AI処理、データ非保持が守られず」――Notionが委託先の問題指摘、漏えいの恐れ巡り（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2611/13/2000003172/
+・AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems（Hacker News） https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>エヌビディアの共同創業者ジェンスン・フアン氏がCEOを辞任した件と、輸出が禁止されたチップが中国の有力AIモデルの学習に使われた可能性を指摘する研究をまとめて解説します。ほかに、マイクロソフト365の長引く障害、チャットジーピーティーで買い物までできる新機能「ウォレット」、ノーションAIのデータ漏えいの恐れ、そしてAIがゲーデルの未発表ノートから数百の定理を見つけた話題をお届けします。
+
+紹介したニュース:
+・The unfolding Jensen Huang scandal: a timeline（TechCrunch AI） https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
+・Microsoft 365の接続障害が長期化 OutlookやCopilotなどに影響（Impress Watch） https://www.watch.impress.co.jp/docs/news/2156244.html
+・ChatGPT’s new Wallet lets AI agents shop and check out for you（TechCrunch AI） https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/
+・Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!（TechCrunch AI） https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/
+・「AI処理、データ非保持が守られず」――Notionが委託先の問題指摘、漏えいの恐れ巡り（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2611/13/2000003172/
+・AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems（Hacker News） https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261114.mp3" length="4579200" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261114</guid>
+      <pubDate>Sat, 14 Nov 2026 08:33:58 +0900</pubDate>
+      <itunes:duration>00:09:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/13 エヌビディアのフアンCEOが辞任、アンソロピックが上場へ、グーグルの新モデル登場</title>
+      <description>エヌビディアを共同創業から率いてきたジェンスン・フアン氏が辞任し、クレスCFOが暫定CEOに就きました。グーグルの新モデル「ジェミニ フォー ハイドロジェン」、アンソロピックの新規株式公開、マイクロソフト365の大規模障害、AWS公式の無料ローカルエミュレーター、ユナイテッド航空によるAIエージェント経由の予約制限についてもお伝えします。
+
+紹介したニュース:
+・NVIDIA、“革ジャンCEO”ことフアン氏が辞任 クレスCFOが暫定CEOに（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/12/2000003160/
+・Google、高速で低価格の「Gemini 4 Hydrogen」発表 無料ユーザーも利用可能（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/13/2000003162/
+・Anthropic IPO（Hacker News） https://ipo.anthropic.com/us/
+・Microsoft 365で大規模障害 「Outlook」でメールにアクセスできず、「Teams」など複数サービスに影響（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/13/2000003161/
+・AWSをローカルマシン上でエミュレートする、AWS公式の「AWSエミューレタ」正式リリース（Publickey） https://www.publickey1.jp/blog/26/awsawsaws_1.html
+・United Airlines blocks AI agents from booking flights, citing cybersecurity risks（TechCrunch AI） https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>エヌビディアを共同創業から率いてきたジェンスン・フアン氏が辞任し、クレスCFOが暫定CEOに就きました。グーグルの新モデル「ジェミニ フォー ハイドロジェン」、アンソロピックの新規株式公開、マイクロソフト365の大規模障害、AWS公式の無料ローカルエミュレーター、ユナイテッド航空によるAIエージェント経由の予約制限についてもお伝えします。
+
+紹介したニュース:
+・NVIDIA、“革ジャンCEO”ことフアン氏が辞任 クレスCFOが暫定CEOに（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/12/2000003160/
+・Google、高速で低価格の「Gemini 4 Hydrogen」発表 無料ユーザーも利用可能（ITmedia AI+） https://www.itmedia.co.jp/news/article/2611/13/2000003162/
+・Anthropic IPO（Hacker News） https://ipo.anthropic.com/us/
+・Microsoft 365で大規模障害 「Outlook」でメールにアクセスできず、「Teams」など複数サービスに影響（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/13/2000003161/
+・AWSをローカルマシン上でエミュレートする、AWS公式の「AWSエミューレタ」正式リリース（Publickey） https://www.publickey1.jp/blog/26/awsawsaws_1.html
+・United Airlines blocks AI agents from booking flights, citing cybersecurity risks（TechCrunch AI） https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261113.mp3" length="4296768" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261113</guid>
+      <pubDate>Fri, 13 Nov 2026 08:39:08 +0900</pubDate>
+      <itunes:duration>00:08:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11/12 エヌビディアCEO解任報道、グーグルの判断特化エーピーアイ、ユナイテッド航空がAIエージェントの予約を禁止 ほか</title>
+      <description>エヌビディアの取締役会がジェンスン・フアンCEOの解任を検討していると報じられ、株価が大きく下がりました。ほかに、グーグルの判断特化型「ジェミニ・ディシジョンズ・エーピーアイ」、ユナイテッド航空によるAIエージェント経由の予約禁止、オープンエーアイのエーピーアイ国内処理対応、ユミルリンクの大規模な情報漏えい、エーダブリューエスの「ナイトロ・サンドボックス」を取り上げます。
+
+紹介したニュース:
+・Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang（TechCrunch AI） https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/
+・Google、選択肢から答えを選ぶことに特化した「Gemini Decisions API」発表 回答を生成せず確率で返す（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2611/12/2000003123/
+・United Airlines bans AI agents from booking flights on behalf of travelers（Hacker News） https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/
+・OpenAI、APIの処理・推論が国内で可能に GPT-6 Lunaから（Impress Watch） https://www.watch.impress.co.jp/docs/news/2155544.html
+・メール配信のユミルリンク、不正アクセスで約4786万件漏えい JR東海やアイスタイルに影響（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/11/2000003114/
+・AWS、AIエージェント向けに強力な隔離環境とネイティブなEC2性能を備えた軽量VM「AWS Nitro Sandboxes」提供開始（Publickey） https://www.publickey1.jp/blog/26/awsaiec2vmaws_nitro_sandboxes.html
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</description>
+      <itunes:summary>エヌビディアの取締役会がジェンスン・フアンCEOの解任を検討していると報じられ、株価が大きく下がりました。ほかに、グーグルの判断特化型「ジェミニ・ディシジョンズ・エーピーアイ」、ユナイテッド航空によるAIエージェント経由の予約禁止、オープンエーアイのエーピーアイ国内処理対応、ユミルリンクの大規模な情報漏えい、エーダブリューエスの「ナイトロ・サンドボックス」を取り上げます。
+
+紹介したニュース:
+・Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang（TechCrunch AI） https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/
+・Google、選択肢から答えを選ぶことに特化した「Gemini Decisions API」発表 回答を生成せず確率で返す（ITmedia AI+） https://www.itmedia.co.jp/aiplus/article/2611/12/2000003123/
+・United Airlines bans AI agents from booking flights on behalf of travelers（Hacker News） https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/
+・OpenAI、APIの処理・推論が国内で可能に GPT-6 Lunaから（Impress Watch） https://www.watch.impress.co.jp/docs/news/2155544.html
+・メール配信のユミルリンク、不正アクセスで約4786万件漏えい JR東海やアイスタイルに影響（ITmedia NEWS） https://www.itmedia.co.jp/news/article/2611/11/2000003114/
+・AWS、AIエージェント向けに強力な隔離環境とネイティブなEC2性能を備えた軽量VM「AWS Nitro Sandboxes」提供開始（Publickey） https://www.publickey1.jp/blog/26/awsaiec2vmaws_nitro_sandboxes.html
+
+音声: VOICEVOX:四国めたん / VOICEVOX:ずんだもん</itunes:summary>
+      <enclosure url="https://foxstarcats.github.io/News/episodes/20261112.mp3" length="4525440" type="audio/mpeg"/>
+      <guid isPermaLink="false">20261112</guid>
+      <pubDate>Thu, 12 Nov 2026 09:44:13 +0900</pubDate>
+      <itunes:duration>00:09:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
